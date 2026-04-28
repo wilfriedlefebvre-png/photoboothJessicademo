@@ -1,0 +1,17 @@
+:root {
+  --blush: #f2c4c4;
+  --blush-light: #fae8e8;
+  --blush-deep: #e8a0a0;
+  --champagne: #f5e6c8;
+  --rose-gold: #c8846a;
+  --rose-dark: #a0604a;
+  --ivory: #fdfaf5;
+  --cream: #f8f2e8;
+  --warm-white: #fffcf8;
+  --taupe: #9a8880;
+  --dark-text: #3a2e2a;
+  --mid-text: #6a5a54;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--warm-white); color: var(--dark-text); font-family: 'Lato', sans-serif; overflow-x: hidden; }
